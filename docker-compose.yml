@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/perber/leafwiki:v0.15.1
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/app/data
+    restart: unless-stopped
